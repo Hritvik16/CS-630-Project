@@ -1,4 +1,6 @@
 # Asynchronous Deterministic Coupling for Distributed Spatial Simulations
+
+**[Open the interactive demo](https://hritvik16.github.io/CS-630-Project/)**: a JavaScript version in [`docs/`](docs) that compares the two approaches under network lag.
 **Author**: Hritvik
 **Course**: CS 630 - Distributed Systems
 
